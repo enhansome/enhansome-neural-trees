@@ -842,7 +842,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T01:37:36.608Z",
+    "last_updated": "2026-12-01T09:04:45.575Z",
     "original_repository_info": {
       "archived": false,
       "description": "Introduction, selected papers and possible corresponding codes in our review paper \"A Survey of Neural Trees\"",
@@ -854,7 +854,7 @@
       "open_issues": 0,
       "owner": "zju-vipa",
       "repo": "awesome-neural-trees",
-      "stars": 86,
+      "stars": 87,
       "topics": [
         "awesome-list",
         "decision-trees",
